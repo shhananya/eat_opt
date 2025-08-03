@@ -1,0 +1,30 @@
+tasks:
+  - id: research_task
+    description: Research competitor SEO
+    expected_output: A list of competitor SEO strategies and observed patterns
+    input_variables:
+      - product_url
+
+  - id: seo_analysis_task
+    description: Analyze SEO of product pages
+    expected_output: SEO recommendations
+    input_variables:
+      - product_url
+
+  - id: seo_score_task
+    description: Score SEO effectiveness
+    expected_output: A score and explanation
+    input_variables:
+      - product_url
+
+  - id: product_audit_task
+    description: Audit product listings
+    expected_output: A detailed audit report
+    input_variables:
+      - product_url
+
+  - id: pricing_optimization_task
+    description: Suggest optimized pricing
+    expected_output: Optimized price suggestion based on market trends
+    input_variables:
+      - product_url

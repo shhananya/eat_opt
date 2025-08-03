@@ -1,0 +1,23 @@
+[project]
+name = "ecom_opt"
+version = "0.1.0"
+description = "ecom_opt using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[tools]>=0.152.0,<1.0.0"
+]
+
+[project.scripts]
+ecom_opt = "ecom_opt.main:run"
+run_crew = "ecom_opt.main:run"
+train = "ecom_opt.main:train"
+replay = "ecom_opt.main:replay"
+test = "ecom_opt.main:test"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"
